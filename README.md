@@ -6,7 +6,7 @@ memakai angin. Alat ini mencatat tekanan tangki saat
 kompresor tidak dipakai, lalu membunyikan alarm kalau
 tekanannya turun melewati ambang.
 
-Video YouTube (Short): link menyusul setelah upload
+Video YouTube (Short): https://youtube.com/shorts/eZqG63NlmZU
 Channel: Sagalana — https://www.youtube.com/@sagalana8347
 
 ## Cara kerja
