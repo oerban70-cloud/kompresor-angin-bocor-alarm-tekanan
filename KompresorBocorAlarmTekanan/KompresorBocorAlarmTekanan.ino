@@ -1,6 +1,6 @@
 /*
+ * Video YouTube (Short): https://youtube.com/shorts/eZqG63NlmZU
  * Channel: Sagalana — https://www.youtube.com/@sagalana8347
- * (link video Short menyusul sesudah publish)
  */
 // Kompresor Angin Bocor Pelan? Alarm Tahu Tekanan Turun!
 // ESP32 + sensor tekanan analog tangki + buzzer + 3 LED
