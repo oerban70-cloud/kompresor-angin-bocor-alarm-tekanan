@@ -1,5 +1,6 @@
 /*
  * Video YouTube (Short): https://youtube.com/shorts/eZqG63NlmZU
+ * Video tutorial lengkap: https://www.youtube.com/watch?v=w9FqfecrDBY
  * Channel: Sagalana — https://www.youtube.com/@sagalana8347
  */
 // Kompresor Angin Bocor Pelan? Alarm Tahu Tekanan Turun!
